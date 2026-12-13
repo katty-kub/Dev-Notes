@@ -9,7 +9,7 @@ const Home = async () => {
     <Container>
       <div className="py-7 md:py-14">
         <h1 className="mb-4 text-xs font-bold tracking-widest text-muted uppercase md:mb-6">
-          Notebooks
+          Sešity
         </h1>
         {notebooks.length > 0 ? (
           <ul className="grid gap-5 lg:grid-cols-3">
