@@ -70,6 +70,9 @@
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 
   --spacing-header: 3.25rem;
+  --spacing-header: 3.25rem;
+
+  --z-index-header: 1;
 }
 
 @layer base {
