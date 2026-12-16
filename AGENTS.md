@@ -58,6 +58,7 @@ ESLint enforces most of the style (`eslint.config.mjs`). Rules it can't fix for 
 - Colors only from the role tokens in `src/app/globals.css` (`bg-surface`, `text-muted`, `bg-primary`). Never a palette name (`--cyber-cyan`), hex, `oklch()` or an arbitrary value (`bg-[#fff]`) in components. Tailwind's default palette is turned off.
 - Fonts (`font-sans`, `font-mono`), font sizes and spacing come from Tailwind's default scale and the tokens in `globals.css`, not arbitrary values (`text-[13px]`).
 - A new color goes into the palette and a role in `globals.css` first, and only after asking a mentor.
+- - Links take their `href` from `ROUTES` in `src/lib/routes.ts` (`ROUTES.HOME`, `ROUTES.NOTEBOOK(slug)`), never a hand-written path.
 
 ## Docs change with the code
 
