@@ -16,3 +16,6 @@ export type Notebook = {
 const notebooks: Notebook[] = mockNotebooks
 
 export const getNotebooks = async () => notebooks
+
+export const getNotebook = async (slug: string) =>
+  notebooks.find((notebook) => notebook.slug === slug)

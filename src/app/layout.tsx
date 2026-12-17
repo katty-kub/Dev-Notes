@@ -26,7 +26,7 @@ const RootLayout = ({ children }: LayoutProps<'/'>) => (
   >
     <body className="flex min-h-dvh flex-col bg-background text-sm text-foreground">
       <Header />
-      <main className="flex-1">{children}</main>
+      <main className="flex flex-1 flex-col">{children}</main>
     </body>
   </html>
 )
