@@ -1,31 +1,12 @@
-import { notFound } from 'next/navigation'
-
-import { Container } from '@/components/Container'
-import { getNotebook, getNotebooks } from '@/data/notebooks'
-
-export const dynamicParams = false
-
-export const generateStaticParams = async () => {
-  const notebooks = await getNotebooks()
-
-  return notebooks.map(({ slug }) => ({ notebookSlug: slug }))
-}
-
-const NotebookPage = async ({ params }: PageProps<'/[notebookSlug]'>) => {
-  const { notebookSlug } = await params
-  const notebook = await getNotebook(notebookSlug)
-
-  if (!notebook) {
-    notFound()
-  }
-
-  return (
-    <Container>
-      <div className="py-7 md:py-14">
-        <h1 className="text-2xl font-bold tracking-tight">{notebook.name}</h1>
-      </div>
-    </Container>
-  )
-}
+const NotebookPage = () => (
+  <div className="flex min-w-0 flex-1">
+    <div className="flex-1 lg:w-85 lg:flex-none lg:border-r">
+      <div className="h-12 border-b" />
+    </div>
+    <div className="hidden min-w-0 flex-1 lg:block">
+      <div className="h-12 border-b" />
+    </div>
+  </div>
+)
 
 export default NotebookPage
