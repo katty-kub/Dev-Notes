@@ -4,6 +4,7 @@ type Cluster = {
   slug: string
   name: string
   color: string
+  noteCount: number
 }
 
 export type Notebook = {
