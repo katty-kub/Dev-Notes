@@ -4,14 +4,14 @@
     "name": "Starter",
     "noteCount": 277,
     "clusters": [
-      { "slug": "react", "name": "React", "color": "cyan" },
-      { "slug": "typescript", "name": "TypeScript", "color": "violet" },
-      { "slug": "css", "name": "CSS", "color": "pink" },
-      { "slug": "javascript", "name": "JavaScript", "color": "yellow" },
-      { "slug": "node", "name": "Node", "color": "green" },
-      { "slug": "api", "name": "API", "color": "orange" },
-      { "slug": "testing", "name": "Testování", "color": "blue" },
-      { "slug": "tooling", "name": "Nástroje", "color": "red" }
+      { "slug": "react", "name": "React", "color": "cyan", "noteCount": 68 },
+      { "slug": "typescript", "name": "TypeScript", "color": "violet", "noteCount": 51 },
+      { "slug": "css", "name": "CSS", "color": "pink", "noteCount": 38 },
+      { "slug": "javascript", "name": "JavaScript", "color": "yellow", "noteCount": 55 },
+      { "slug": "node", "name": "Node", "color": "green", "noteCount": 37 },
+      { "slug": "api", "name": "API", "color": "orange", "noteCount": 44 },
+      { "slug": "testing", "name": "Testování", "color": "blue", "noteCount": 28 },
+      { "slug": "tooling", "name": "Nástroje", "color": "red", "noteCount": 36 }
     ]
   },
   {
@@ -19,17 +19,28 @@
     "name": "API",
     "noteCount": 42,
     "clusters": [
-      { "slug": "basics", "name": "Základy", "color": "green" },
-      { "slug": "styles-and-patterns", "name": "Styly a vzory", "color": "cyan" },
-      { "slug": "contracts-tests-docs", "name": "Kontrakty, testy a dokumentace", "color": "pink" },
-      { "slug": "reliability-and-performance", "name": "Spolehlivost a výkon", "color": "violet" },
-      { "slug": "api-design", "name": "Návrh a vývoj API", "color": "yellow" },
+      { "slug": "basics", "name": "Základy", "color": "green", "noteCount": 10 },
+      { "slug": "styles-and-patterns", "name": "Styly a vzory", "color": "cyan", "noteCount": 7 },
+      {
+        "slug": "contracts-tests-docs",
+        "name": "Kontrakty, testy a dokumentace",
+        "color": "pink",
+        "noteCount": 6
+      },
+      {
+        "slug": "reliability-and-performance",
+        "name": "Spolehlivost a výkon",
+        "color": "violet",
+        "noteCount": 7
+      },
+      { "slug": "api-design", "name": "Návrh a vývoj API", "color": "yellow", "noteCount": 12 },
       {
         "slug": "operations-and-observability",
         "name": "Provoz a observabilita",
-        "color": "orange"
+        "color": "orange",
+        "noteCount": 3
       },
-      { "slug": "auth-and-security", "name": "Auth a bezpečnost", "color": "blue" }
+      { "slug": "auth-and-security", "name": "Auth a bezpečnost", "color": "blue", "noteCount": 10 }
     ]
   },
   {
@@ -37,14 +48,34 @@
     "name": "Backend",
     "noteCount": 91,
     "clusters": [
-      { "slug": "architecture", "name": "Architektura", "color": "blue" },
-      { "slug": "data-and-persistence", "name": "Data a persistence", "color": "yellow" },
-      { "slug": "messaging-and-jobs", "name": "Messaging a joby", "color": "pink" },
-      { "slug": "concurrency-and-scaling", "name": "Souběžnost a škálování", "color": "violet" },
-      { "slug": "operations-and-deploy", "name": "Provoz a deploy", "color": "red" },
-      { "slug": "nodejs", "name": "Node.js", "color": "green" },
-      { "slug": "python", "name": "Python", "color": "orange" },
-      { "slug": "postgresql", "name": "PostgreSQL", "color": "cyan" }
+      { "slug": "architecture", "name": "Architektura", "color": "blue", "noteCount": 11 },
+      {
+        "slug": "data-and-persistence",
+        "name": "Data a persistence",
+        "color": "yellow",
+        "noteCount": 13
+      },
+      {
+        "slug": "messaging-and-jobs",
+        "name": "Messaging a joby",
+        "color": "pink",
+        "noteCount": 11
+      },
+      {
+        "slug": "concurrency-and-scaling",
+        "name": "Souběžnost a škálování",
+        "color": "violet",
+        "noteCount": 11
+      },
+      {
+        "slug": "operations-and-deploy",
+        "name": "Provoz a deploy",
+        "color": "red",
+        "noteCount": 14
+      },
+      { "slug": "nodejs", "name": "Node.js", "color": "green", "noteCount": 10 },
+      { "slug": "python", "name": "Python", "color": "orange", "noteCount": 11 },
+      { "slug": "postgresql", "name": "PostgreSQL", "color": "cyan", "noteCount": 13 }
     ]
   }
 ]

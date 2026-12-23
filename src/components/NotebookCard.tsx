@@ -1,22 +1,12 @@
 import Link from 'next/link'
 
+import { ClusterDot } from '@/components/ClusterDot'
 import type { Notebook } from '@/data/notebooks'
 import { pluralize } from '@/lib/pluralize'
 import { ROUTES } from '@/lib/routes'
 
 const NOTE_FORMS = { one: 'poznámka', few: 'poznámky', other: 'poznámek' }
 const CLUSTER_FORMS = { one: 'okruh', few: 'okruhy', other: 'okruhů' }
-
-const CLUSTER_COLORS: Record<string, string> = {
-  blue: 'bg-cluster-blue',
-  cyan: 'bg-cluster-cyan',
-  green: 'bg-cluster-green',
-  orange: 'bg-cluster-orange',
-  pink: 'bg-cluster-pink',
-  red: 'bg-cluster-red',
-  violet: 'bg-cluster-violet',
-  yellow: 'bg-cluster-yellow',
-}
 
 type NotebookCardProps = {
   notebook: Notebook
@@ -38,10 +28,7 @@ export const NotebookCard = ({ notebook }: NotebookCardProps) => {
       <ul className="grid gap-2 text-muted">
         {clusters.map((cluster) => (
           <li key={cluster.slug} className="flex min-w-0 items-center gap-2.5">
-            <span
-              aria-hidden="true"
-              className={`size-2 shrink-0 rounded-full ${CLUSTER_COLORS[cluster.color]}`}
-            />
+            <ClusterDot color={cluster.color} />
             <span className="truncate">{cluster.name}</span>
           </li>
         ))}
