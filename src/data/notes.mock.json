@@ -1,0 +1,422 @@
+[
+  {
+    "notebookSlug": "starter",
+    "slug": "tuply",
+    "title": "Tuply",
+    "excerpt": "Tuple je pole s pevným počtem prvků, kde má každá pozice svůj typ.",
+    "clusterSlugs": ["typescript"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "deklaracni-soubory",
+    "title": "Deklarační soubory",
+    "excerpt": "Deklarační soubor (.d.ts) popisuje typy kódu, který sám žádné nemá.",
+    "clusterSlugs": ["typescript"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "klice-v-seznamech",
+    "title": "Klíče v seznamech",
+    "excerpt": "Podle klíče React pozná, která položka seznamu je která, když se seznam změní.",
+    "clusterSlugs": ["react"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "keyof",
+    "title": "keyof",
+    "excerpt": "Operátor keyof udělá z typu objektu union (sjednocení) jeho klíčů.",
+    "clusterSlugs": ["typescript"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "middleware",
+    "title": "Middleware",
+    "excerpt": "Middleware je funkce, kterou request projde dřív, než se dostane k handleru.",
+    "clusterSlugs": ["node", "api"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "proces-a-signaly",
+    "title": "Proces a signály",
+    "excerpt": "Proces dostane při ukončení signál a já rozhodnu, co se před koncem ještě dokončí.",
+    "clusterSlugs": ["node"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "zaklady-oauth",
+    "title": "Základy OAuth",
+    "excerpt": "OAuth pustí aplikaci k účtu uživatele, aniž by uviděla jeho heslo.",
+    "clusterSlugs": ["api"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "snapshot-testy",
+    "title": "Snapshot testy",
+    "excerpt": "Snapshot test uloží výstup komponenty a příště ohlásí každý rozdíl.",
+    "clusterSlugs": ["testing"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "generika",
+    "title": "Generika",
+    "excerpt": "Typy s parametry, takže jedna funkce nebo komponenta funguje pro mnoho typů a neztratí typovou bezpečnost.",
+    "clusterSlugs": ["typescript"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "commonjs-vs-esm",
+    "title": "CommonJS vs ESM",
+    "excerpt": "CommonJS načítá moduly přes require, ESM přes import, a v jednom projektu se snadno poperou.",
+    "clusterSlugs": ["node", "javascript"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "gradienty",
+    "title": "Gradienty",
+    "excerpt": "Gradient je plynulý přechod barev, který se v CSS chová jako obrázek na pozadí.",
+    "clusterSlugs": ["css"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "usereducer",
+    "title": "useReducer",
+    "excerpt": "Hook useReducer drží stav na jednom místě a mění ho jen přes pojmenované akce.",
+    "clusterSlugs": ["react"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "monorepo",
+    "title": "Monorepo",
+    "excerpt": "Monorepo drží víc balíčků v jednom repozitáři, takže sdílí nástroje i verze.",
+    "clusterSlugs": ["tooling"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "msw",
+    "title": "MSW",
+    "excerpt": "MSW zachytí request na úrovni sítě, takže test běží proti falešnému API beze změny kódu.",
+    "clusterSlugs": ["testing", "api"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "typy-pro-node",
+    "title": "Typy pro Node",
+    "excerpt": "Balíček @types/node dodá typy pro vestavěné moduly Node, bez něj TypeScript nezná ani process.",
+    "clusterSlugs": ["typescript", "node"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "closures",
+    "title": "Closures",
+    "excerpt": "Funkce si pamatuje proměnné ze scope (rozsahu platnosti), ve kterém vznikla, i když ten scope už skončil.",
+    "clusterSlugs": ["javascript"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "strankovani",
+    "title": "Stránkování",
+    "excerpt": "Stránkování vrací dlouhý seznam po částech, podle čísla stránky nebo kurzoru.",
+    "clusterSlugs": ["api"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "query-parametry",
+    "title": "Query parametry",
+    "excerpt": "Query parametry jsou část URL za otazníkem, kterou posílám filtry a řazení.",
+    "clusterSlugs": ["api"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "vlastni-hooky",
+    "title": "Vlastní hooky",
+    "excerpt": "Vlastní hook je funkce začínající na use, do které vytáhnu logiku sdílenou mezi komponentami.",
+    "clusterSlugs": ["react"]
+  },
+  {
+    "notebookSlug": "starter",
+    "slug": "generatory",
+    "title": "Generátory",
+    "excerpt": "Generátor je funkce, kterou jde pozastavit na yield a později pustit dál.",
+    "clusterSlugs": ["javascript"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "struktura-requestu-a-response",
+    "title": "Struktura requestu a response",
+    "excerpt": "Každá HTTP výměna má na obou stranách stejné čtyři části: úvodní řádek, headery (hlavičky), prázdný řádek, tělo.",
+    "clusterSlugs": ["basics"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "specifikace-openapi",
+    "title": "Specifikace OpenAPI",
+    "excerpt": "Standardní, strojově čitelný způsob, jak sepsat API kontrakt HTTP API: cesty, parametry, schémata requestů (požadavků) a responses (odpovědí), autentizace.",
+    "clusterSlugs": ["contracts-tests-docs"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "grpc",
+    "title": "gRPC",
+    "excerpt": "RPC framework od Googlu: kontrakt je soubor .proto, zprávy jsou Protocol Buffers (binární), transport je HTTP/2 se streamingem oběma směry.",
+    "clusterSlugs": ["styles-and-patterns"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "rpc",
+    "title": "RPC",
+    "excerpt": "Remote Procedure Call (vzdálené volání procedury): API je seznam funkcí, které voláš přes síť.",
+    "clusterSlugs": ["styles-and-patterns"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "rest",
+    "title": "REST",
+    "excerpt": "Styl, ne protokol: resources (zdroje) s URI, pevná sada HTTP metod, reprezentace (obvykle JSON) a bezstavovost.",
+    "clusterSlugs": ["styles-and-patterns", "basics"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "http-stavove-kody",
+    "title": "HTTP stavové kódy",
+    "excerpt": "Tři číslice, které klientovi řeknou, co se zhruba stalo, dřív než přečte jediný bajt těla.",
+    "clusterSlugs": ["basics"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "webhooky",
+    "title": "Webhooky",
+    "excerpt": "API volá tebe: zaregistruješ URL a poskytovatel tam pošle HTTP POST, když se něco stane.",
+    "clusterSlugs": ["styles-and-patterns", "reliability-and-performance"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "timeouty",
+    "title": "Timeouty",
+    "excerpt": "Každé volání přes síť potřebuje deadline.",
+    "clusterSlugs": ["reliability-and-performance"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "scopes-role-a-opravneni",
+    "title": "Scopes, role a oprávnění",
+    "excerpt": "Tři způsoby, jak říct, co volající smí dělat, ve třech různých vzdálenostech od kódu.",
+    "clusterSlugs": ["auth-and-security"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "oauth-2-0",
+    "title": "OAuth 2.0",
+    "excerpt": "Framework pro delegovaný přístup: uživatel dovolí aplikaci jednat jeho jménem vůči API, aniž by jí dal své heslo.",
+    "clusterSlugs": ["auth-and-security"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "media-types-a-content-negotiation",
+    "title": "Media types a content negotiation",
+    "excerpt": "Media type (application/json, text/csv, image/png) říká, jak tělo číst.",
+    "clusterSlugs": ["basics"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "websockets",
+    "title": "WebSockets",
+    "excerpt": "Jedno dlouhožijící TCP spojení povýšené (upgrade) z HTTP, kde obě strany můžou kdykoli posílat zprávy.",
+    "clusterSlugs": ["styles-and-patterns"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "contract-testing",
+    "title": "Contract testing",
+    "excerpt": "Testy, které ověřují, že se provider (poskytovatel API) a consumer (konzument API) pořád shodnou na API kontraktu, aniž by se obě strany pouštěly end-to-end.",
+    "clusterSlugs": ["contracts-tests-docs"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "autentizace-vs-autorizace",
+    "title": "Autentizace vs autorizace",
+    "excerpt": "Autentizace odpovídá na otázku „kdo volá“.",
+    "clusterSlugs": ["auth-and-security"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "rate-limiting-throttling-a-kvoty",
+    "title": "Rate limiting, throttling a kvóty",
+    "excerpt": "Limity toho, kolik se klient smí ptát.",
+    "clusterSlugs": ["reliability-and-performance", "operations-and-observability"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "graphql",
+    "title": "GraphQL",
+    "excerpt": "Jeden endpoint (koncový bod API), typované schéma a klient napíše query (dotaz), která přesně říká, jaká pole chce.",
+    "clusterSlugs": ["styles-and-patterns"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "podminene-requesty-a-optimisticka-soubeznost",
+    "title": "Podmíněné requesty a optimistická souběžnost",
+    "excerpt": "Dva klienti upravují stejnou poznámku.",
+    "clusterSlugs": ["api-design"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "jwt-a-validace-tokenu",
+    "title": "JWT a validace tokenů",
+    "excerpt": "JSON Web Token jsou tři base64url části spojené tečkami: header (hlavička), payload (obsah, claims – tvrzení) a podpis.",
+    "clusterSlugs": ["auth-and-security"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "http-metody",
+    "title": "HTTP metody",
+    "excerpt": "Slovesa HTTP.",
+    "clusterSlugs": ["basics"]
+  },
+  {
+    "notebookSlug": "api",
+    "slug": "bezstavovost",
+    "title": "Bezstavovost",
+    "excerpt": "Každý request (požadavek) nese všechno, co server potřebuje k jeho vyřízení.",
+    "clusterSlugs": ["basics"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "message-brokery",
+    "title": "Message brokery",
+    "excerpt": "Message broker (zprostředkovatel zpráv) je krabice uprostřed, která přijímá zprávy od producerů (producentů), ukládá je a doručuje je consumerům (konzumentům), takže obě strany nemusí nikdy běžet ve stejnou chvíli ani o sobě vědět.",
+    "clusterSlugs": ["messaging-and-jobs"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "sqlalchemy",
+    "title": "SQLAlchemy",
+    "excerpt": "SQLAlchemy je standardní databázový toolkit pro Python: vrstva Core, která skládá SQL jako pythonní výrazy, a nad ní ORM, které mapuje třídy na tabulky a sleduje změny v session.",
+    "clusterSlugs": ["python"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "testovani-node-sluzby",
+    "title": "Testování Node služby",
+    "excerpt": "Node službu testuju ve třech vrstvách: čistou logiku unit testy, HTTP routy in-process (uvnitř procesu) proti skutečné aplikaci s falešnými nebo kontejnerizovanými závislostmi a pár end-to-end kontrol proti nasazenému prostředí.",
+    "clusterSlugs": ["nodejs"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "gil",
+    "title": "GIL",
+    "excerpt": "Global Interpreter Lock je mutex (zámek se vzájemným vyloučením) v CPythonu, který dovolí vykonávat Python bytecode vždy jen jednomu vláknu.",
+    "clusterSlugs": ["python"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "celery",
+    "title": "Celery",
+    "excerpt": "Celery je standardní fronta úloh v Pythonu: oddekoruješ funkci, zavoláš .delay() a nějaký worker (pracovní proces) někde vyzvedne zprávu z brokeru (zprostředkovatele zpráv) a spustí ji.",
+    "clusterSlugs": ["python"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "orm-vs-query-buildery",
+    "title": "ORM vs query buildery",
+    "excerpt": "ORM mapuje řádky na objekty a píše SQL za mě.",
+    "clusterSlugs": ["data-and-persistence"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "zalohy-a-obnova",
+    "title": "Zálohy a obnova",
+    "excerpt": "Záloha je kopie dat, která přežije selhání, se kterým jste nepočítali: smazanou tabulku, špatnou migraci, ransomware, výpadek regionu.",
+    "clusterSlugs": ["data-and-persistence", "postgresql"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "at-least-once-doruceni-a-idempotentni-consumeri",
+    "title": "At-least-once doručení a idempotentní consumeři",
+    "excerpt": "Každý prakticky použitelný broker doručuje aspoň jednou: když se ztratí ack (potvrzení), broker nemůže vědět, jestli consumer (konzument) dokončil práci, takže zprávu pošle znovu.",
+    "clusterSlugs": ["messaging-and-jobs"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "dead-letter-fronty",
+    "title": "Dead-letter fronty",
+    "excerpt": "Dead-letter fronta (DLQ, fronta „mrtvých“ zpráv) je místo, kam jde zpráva poté, co příliš mnohokrát selhala, takže se přestane opakovat, přestane blokovat frontu a zůstane k dispozici pro člověka nebo redrive job (job, který zprávy vrátí zpátky ke zpracování).",
+    "clusterSlugs": ["messaging-and-jobs"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "konfigurace",
+    "title": "Konfigurace",
+    "excerpt": "Konfigurace je každá hodnota, kterou kód potřebuje a která není kód: porty, URL, přístupové údaje, limity, přepínače.",
+    "clusterSlugs": ["architecture"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "relacni-vs-dokumentova-vs-key-value",
+    "title": "Relační vs dokumentová vs key-value",
+    "excerpt": "Tři způsoby, jak uložit stejná fakta: řádky v tabulkách s cizími klíči, soběstačné dokumenty, nebo neprůhledné hodnoty pod klíčem.",
+    "clusterSlugs": ["data-and-persistence"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "acid-a-transakce",
+    "title": "ACID a transakce",
+    "excerpt": "Transakce seskupí několik příkazů tak, aby se buď projevily všechny, nebo žádný, a aby ostatní sessions nikdy neviděly napůl hotový stav.",
+    "clusterSlugs": ["data-and-persistence"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "sprava-secrets",
+    "title": "Správa secrets",
+    "excerpt": "Secret je jakákoli hodnota, jejíž únik znamená incident: hesla k databázím, API klíče, podepisovací klíče, privátní TLS klíče.",
+    "clusterSlugs": ["operations-and-deploy"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "asyncio",
+    "title": "asyncio",
+    "excerpt": "asyncio je kooperativní souběžnost v Pythonu: jedno vlákno, jeden event loop, korutiny, které vracejí řízení při každém await.",
+    "clusterSlugs": ["python"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "problem-n-1",
+    "title": "Problém N+1",
+    "excerpt": "Problém N+1 je jeden dotaz na načtení seznamu a pak jeden další dotaz pro každou položku toho seznamu.",
+    "clusterSlugs": ["data-and-persistence"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "outbox-pattern",
+    "title": "Outbox pattern",
+    "excerpt": "Outbox pattern udělá z „ulož objednávku a publikuj OrderPlaced“ atomickou operaci bez distribuované transakce.",
+    "clusterSlugs": ["messaging-and-jobs"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "replikace",
+    "title": "Replikace",
+    "excerpt": "Replikace udržuje kopie databáze na jiných strojích tak, že každou změnu posílá z primáru na repliky.",
+    "clusterSlugs": ["data-and-persistence"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "infrastructure-as-code",
+    "title": "Infrastructure as Code",
+    "excerpt": "Infrastructure as Code (infrastruktura jako kód) znamená, že každý cloudový prostředek (VPC, cluster, databáze, bucket, DNS záznam, IAM role) je deklarovaný v souborech, zrevidovaný v pull requestu a aplikovaný nástrojem, který spočítá rozdíl mezi tím, co je deklarované, a tím, co existuje.",
+    "clusterSlugs": ["operations-and-deploy"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "modely-soubeznosti",
+    "title": "Modely souběžnosti",
+    "excerpt": "Model souběžnosti určuje, jak server obsluhuje mnoho requestů (požadavků) najednou na omezeném počtu CPU: jedno vlákno multiplexující I/O přes event loop (smyčku událostí), mnoho OS vláken, mnoho procesů, nebo kombinace.",
+    "clusterSlugs": ["concurrency-and-scaling"]
+  },
+  {
+    "notebookSlug": "backend",
+    "slug": "backpressure",
+    "title": "Backpressure",
+    "excerpt": "Backpressure (zpětný tlak, zpomalení producenta) je to, co se děje, když consumer (konzument) řekne rychlejšímu producerovi, ať zpomalí, místo aby bufferoval všechno, dokud nedojde paměť.",
+    "clusterSlugs": ["messaging-and-jobs"]
+  }
+]
